@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eb1cc5cc;
+  color: #00050388;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  border: 2px solid #aa2071;
+  border-radius: 10px;
+  background: #16747e;
+}
+
+.dark-mode .container {
+  background: #1e1e1e;
+  border-color: #444;
+}
+
+.quote-display {
+  font-size: 1.3rem;
+  margin: 20px 0;
+  padding: 10px;
+  border: 1px dashed #aaa;
+  min-height: 70px;
+}
+
+textarea {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 10px;
+  margin-bottom: 15px;
+  resize: none;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}

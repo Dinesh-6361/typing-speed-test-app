@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Typing Speed Test</h1>
+    
+    <div class="theme-toggle">
+      <label>
+        <input type="checkbox" id="themeSwitch"> Dark Mode
+      </label>
+    </div>
+
+    <div class="quote-display" id="quoteDisplay">Loading quote...</div>
+
+    <textarea id="quoteInput" placeholder="Start typing here..." rows="4"></textarea>
+
+    <div class="stats">
+      <p>Time Left: <span id="timer">0</span>s</p>
+      <p>Accuracy: <span id="accuracy">0%</span></p>
+      <p>WPM: <span id="wpm">0</span></p>
+    </div>
+
+    <div class="buttons">
+      <button id="resetBtn">Reset</button>
+      <button id="retryBtn">Retry</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
